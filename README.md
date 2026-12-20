@@ -1,54 +1,29 @@
 <img width="1920" height="1080" alt="midnight-systems-guild" src="https://github.com/user-attachments/assets/0d48c21f-8a89-4e2a-ade7-d0efe927ea43" />
 
-# Hey, I'm Sebastian! 👋
+# Hey, I'm Sebastian!
 
-I'm a software engineer who loves turning complex problems into working systems. I enjoy the space where architecture meets implementation, where assumptions get challenged, and where good ideas become useful software.
+I'm a software engineer based in Berlin. I've spent about twenty years building software, much of it in Java. These days I also write a fair amount of Go and Rust.
 
-My background spans distributed systems, production platforms, and developer tooling. I care about building things that are not only fast and reliable, but also understandable and maintainable.
+Some of my favourite engineering problems start with a perfectly ordinary request. Someone wants to see the latest reading from each device in a building. Opening the table takes a minute. By the time I've worked out where the time goes, I'm wondering how much work we can safely skip when the cache falls behind.
 
-### 🔧 What keeps me busy
+I wrote about [that slow table](https://sekaiser.github.io/notes/from-time-series-to-state.html) and [what happens when the cache can't keep up](https://sekaiser.github.io/notes/backpressure-in-a-telemetry-pipeline.html) in my [engineering notebook](https://sekaiser.github.io/).
 
-I work on production systems and engineering tools that help teams build, test, and operate software.
+## Things I've been building
 
-Outside of work, I follow my curiosity into new territory. Lately, that's meant building and experimenting with:
+A lot of my work involves software that talks to physical devices. One problem I keep coming back to is what to do when a gateway executes a command and the worker crashes before it can record the reply. Is it safe to try again?
 
-- **Distributed systems & storage** — Durability, concurrency, recovery, and performance.
-- **Reliable automation** — Making decisions explainable, verifiable, and recoverable.
-- **Systems programming** — Exploring Rust, and thinking about abstractions, correctness, and efficiency.
-- **Developer experience** — Making complex engineering tasks a little less painful.
+That problem is part of [why I built djob](https://sekaiser.github.io/notes/durable-distributed-jobs.html), a [distributed job engine written in Go](https://github.com/duravela/djob).
 
-Java, Rust, and Go are my primary tools, but the interesting problems matter more than the language.
+Testing these systems has led me down a few other paths.
 
-### 🧪 Curious by default
+- [Diorama](https://github.com/pruefwerk/diorama) lets me set up a small world of simulated gateways and devices, inject faults and replay the same scenario without a room full of hardware.
+- [spex](https://github.com/pruefwerk/spex) turns acceptance scenarios into Kubernetes tests. I can read through the generated KUTTL steps before I run them.
 
-I like building things to understand how they work.
+I also like working on problems I can see. With [Bellotto](https://github.com/pruefwerk/bellotto), I get to draw buildings and furnished apartments in SVG and figure out which bits of furniture should disappear behind a wall.
 
-My favorite experiments usually start with a simple question, lead to a prototype, and end with a few more questions than I started with.
+## Writing things down
 
-**Build. Measure. Question assumptions. Learn. Repeat.**
+I tend to find gaps in my understanding when I try to explain something to someone else. Sometimes all it takes is working through [the first twenty requests sent to a 5% canary](https://sekaiser.github.io/notes/when-five-percent-isnt-one-in-twenty.html) and then adding a second dispatcher.
 
-I also enjoy writing about engineering ideas, unexpected findings, and the trade-offs behind technical decisions.
+I write in Emacs with Org mode. Somewhere along the way, publishing those notes became a project of its own. [Berlin](https://github.com/sekaiser/berlin) is the Rust program I use to build [the notebook](https://sekaiser.github.io/).
 
-### 🤖 AI is changing how I build
-
-For over a year, I've been exploring what happens when AI becomes an active part of the engineering process rather than just another productivity tool.
-
-I use it extensively to explore architectures, challenge assumptions, investigate unfamiliar problems, write and review code, and accelerate experimentation.
-
-What fascinates me most isn't simply writing code faster. It's how AI can expand what an individual or a small team can explore, build, and understand.
-
-But faster doesn't automatically mean better. **Engineering judgment, evidence, and accountability still matter.** Perhaps more than ever.
-
-### 🤝 Engineering is a team sport
-
-The best part of engineering is often the people you get to learn from and build alongside.
-
-I value curiosity over certainty, thoughtful disagreements over easy consensus, and teams where sharing knowledge is as natural as writing code.
-
-I believe great engineering isn't just about the systems we build. It's also about making the people around us more capable of building what comes next.
-
----
-
-*Still curious. Still experimenting. Still building.*
-
-[ACM Code of Ethics and Professional Conduct](https://ethics.acm.org/)
