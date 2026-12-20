@@ -2,11 +2,11 @@
 
 # Hey, I'm Sebastian!
 
-I'm a software engineer based in Berlin. I've spent about twenty years building software, much of it in Java. These days I also write a fair amount of Go and Rust.
+I'm a software engineer based in Berlin. I've spent about twenty years building and operating software systems, much of that time working in Java. These days I also write Go and Rust.
 
-Some of my favourite engineering problems start with a perfectly ordinary request. Someone wants to see the latest reading from each device in a building. Opening the table takes a minute. By the time I've worked out where the time goes, I'm wondering how much work we can safely skip when the cache falls behind.
+I like figuring out whether a system does what we wanted it to do. Take a load balancer that sends exactly [5% of requests to a canary](https://sekaiser.github.io/notes/when-five-percent-isnt-one-in-twenty.html). What if every one of those requests is a heartbeat and the canary never sees an alarm?
 
-I wrote about [that slow table](https://sekaiser.github.io/notes/from-time-series-to-state.html) and [what happens when the cache can't keep up](https://sekaiser.github.io/notes/backpressure-in-a-telemetry-pipeline.html) in my [engineering notebook](https://sekaiser.github.io/).
+Sometimes it's my own assumptions that need a closer look. I spent months [experimenting with durable writes](https://sekaiser.github.io/notes/what-it-means-to-own-a-system.html). Cutting the CPU work substantially made surprisingly little difference to throughput.
 
 ## Things I've been building
 
@@ -23,7 +23,6 @@ I also like working on problems I can see. With [Bellotto](https://github.com/pr
 
 ## Writing things down
 
-I tend to find gaps in my understanding when I try to explain something to someone else. Sometimes all it takes is working through [the first twenty requests sent to a 5% canary](https://sekaiser.github.io/notes/when-five-percent-isnt-one-in-twenty.html) and then adding a second dispatcher.
+I often find gaps in my understanding when I try to explain something. Writing about [a table that took up to a minute to load](https://sekaiser.github.io/notes/from-time-series-to-state.html) led me to a question about [what work we can safely skip when the cache falls behind](https://sekaiser.github.io/notes/backpressure-in-a-telemetry-pipeline.html).
 
 I write in Emacs with Org mode. Somewhere along the way, publishing those notes became a project of its own. [Berlin](https://github.com/sekaiser/berlin) is the Rust program I use to build [the notebook](https://sekaiser.github.io/).
-
